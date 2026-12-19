@@ -5,3 +5,8 @@ tflint = '0.66.0'
 
 [settings]
 lockfile = true
+
+[env]
+AWS_EMULATOR_VERSION = "1.0.1325"
+AWS_EMULATOR_PATH = "{{ env.HOME }}/.local/share/iac-lab/aws-emulator"
+_.path = ["{{ env.AWS_EMULATOR_PATH }}/{{ env.AWS_EMULATOR_VERSION }}/bin"]
