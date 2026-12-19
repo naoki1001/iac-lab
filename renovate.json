@@ -1,0 +1,64 @@
+{
+    "$schema": "https://docs.renovatebot.com/renovate-schema.json",
+    "extends": [
+        "config:recommended",
+        "docker:pinDigests",
+        "helpers:pinGitHubActionDigests",
+        "schedule:weekly"
+    ],
+    "timezone": "Asia/Tokyo",
+    "updateNotScheduled": false,
+    "minimumReleaseAge": "14 days",
+    "packageRules": [
+        {
+            "description": "HCSEC-2026-64: Terraform CLI の更新を停止。",
+            "matchManagers": [
+                "mise"
+            ],
+            "matchDepNames": [
+                "terraform"
+            ],
+            "enabled": false
+        },
+        {
+            "description": "HCSEC-2026-64: Terraform Provider の更新を停止。",
+            "matchDatasources": [
+                "terraform-provider"
+            ],
+            "enabled": false
+        },
+        {
+            "description": "HCSEC-2026-64: Terraform のバージョン制約の更新を停止。",
+            "matchManagers": [
+                "terraform"
+            ],
+            "matchDepTypes": [
+                "required_version"
+            ],
+            "enabled": false
+        },
+        {
+            "matchDatasources": [
+                "docker"
+            ],
+            "matchManagers": [
+                "dockerfile"
+            ],
+            "matchPackageNames": [
+                "ghcr.io/jdx/mise"
+            ],
+            "minimumReleaseAgeBehaviour": "timestamp-optional"
+        },
+        {
+            "description": "Ubuntu 26.04 のまま Digest 更新のみ許可する。",
+            "matchManagers": [
+                "dockerfile"
+            ],
+            "matchPackageNames": [
+                "mcr.microsoft.com/devcontainers/base"
+            ],
+            "allowedVersions": "/^ubuntu26\\.04$/",
+            "minimumReleaseAgeBehaviour": "timestamp-optional"
+        }
+    ]
+}
