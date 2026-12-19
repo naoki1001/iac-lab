@@ -1,0 +1,23 @@
+{
+	"name": "iac-lab",
+	"build": {
+		"dockerfile": "Dockerfile"
+	},
+
+	"customizations": {
+		"vscode": {
+			"extensions": [
+				"hashicorp.terraform",
+				"hverlin.mise-vscode",
+				"tamasfe.even-better-toml",
+				"redhat.vscode-yaml"
+			]
+		}
+	},
+
+	"postCreateCommand": "mise trust && mise install",
+
+	"waitFor": "postCreateCommand",
+
+	"remoteUser": "vscode"
+}
