@@ -10,7 +10,8 @@
 				"hashicorp.terraform",
 				"hverlin.mise-vscode",
 				"tamasfe.even-better-toml",
-				"redhat.vscode-yaml"
+				"redhat.vscode-yaml",
+				"EditorConfig.EditorConfig"
 			]
 		}
 	},
