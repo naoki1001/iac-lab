@@ -13,7 +13,9 @@ if [[ ! -d "$search_dir" || "$search_dir" != "$materials_root/"* ]]; then
 fi
 
 mapfile -d '' -t exercise_files < <(
-  find "$search_dir" -type f -name 'exercise.json' -print0
+  find "$search_dir" \
+    -type d -name 'tests' -prune -o \
+    -type f -name 'exercise.json' -print0
 )
 wait "$!"
 
