@@ -14,7 +14,7 @@
 実アカウントの認証情報や設定との干渉を避けるため、Dev Container の使用を推奨します。
 
 ## セットアップ
-以下の手順に従うか、「Clone Repository in Container Volume」で Dev Container を起動してください。
+以下の手順に従うか、`Dev Containers: Clone Repository in Container Volume...` で Dev Container を起動してください。
 
 1. リポジトリを clone し、VS Code で開きます。
 
