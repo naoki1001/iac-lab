@@ -31,3 +31,7 @@ mise.local.toml
 # Environment variables
 .env
 .env.local
+
+# Local exercises and experiments
+/exercises/
+/sandbox/
