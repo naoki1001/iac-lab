@@ -24,7 +24,7 @@ AWS_EC2_METADATA_DISABLED = true
 AWS_DISABLE_HOST_PREFIX_INJECTION = true
 EMULATOR_TELEMETRY = 'off'
 
-# 実際の環境変数をプロジェクト内で解除
+# 実 AWS 環境の認証情報や設定を引き継がないようにする
 AWS_ACCESS_KEY_ID = false
 AWS_SECRET_ACCESS_KEY = false
 AWS_SESSION_TOKEN = false
