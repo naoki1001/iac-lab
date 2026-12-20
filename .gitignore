@@ -1,0 +1,33 @@
+# Terraform
+# Local .terraform directories
+.terraform/
+
+# .tfstate files
+*.tfstate
+*.tfstate.*
+
+# Crash log files
+crash.log
+crash.*.log
+
+# Variable definition files may contain sensitive or environment-specific values
+*.tfvars
+*.tfvars.json
+
+# Ignore transient lock info files created by terraform apply
+.terraform.tfstate.lock.info
+
+# Saved execution plans (terraform plan -out=example.tfplan)
+*.tfplan
+
+# Ignore CLI configuration files
+.terraformrc
+terraform.rc
+
+# mise
+mise.local.toml
+.mise.local.toml
+
+# Environment variables
+.env
+.env.local
